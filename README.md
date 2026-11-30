@@ -191,7 +191,6 @@ Eingabe – Verarbeitung – Ausgabe
 ---
 
 ## Learningsession 6
----
 
 [PAP](LS6/PAP_Mensa_Programm.png)
 
