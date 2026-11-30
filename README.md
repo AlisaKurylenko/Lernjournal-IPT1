@@ -273,3 +273,18 @@ do while
 
 [Aufgaben](./LS7)
 
+
+## Learningsession 8
+
+> Schleifen
+
+---
+
+`30.11.2026:`
+Heute habe ich Mensa Programm mit Schleifen verbessert. 
+
+
+[Arbeitsblatt](LS8/LS8_Arbeitsblatt_Schleifen_Praxisfall_Mensa.pdf)
+
+[Mensa Programm mit Schleifen](LS8/Mensa+Schleife.cs)
+
