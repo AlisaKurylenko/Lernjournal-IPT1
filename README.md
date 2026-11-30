@@ -197,6 +197,8 @@ Eingabe – Verarbeitung – Ausgabe
 
 [Erweiterte Programm Mensa](LS6/LS6.cs)
 
+[Testfälle](LS6/Testfälle_Mensa.md)
+
 ---
 
 ## Learningsession 7
