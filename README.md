@@ -178,51 +178,11 @@ Eingabe – Verarbeitung – Ausgabe
 ---
 
 ### Algorithmus EVA in lineare Programm C#
+[Programm Mensa](LS5/Programm_Mensa.cs)
 
-```
-//Eingabe. Benutzer gibt Artikelname an.
-Console.WriteLine("Artikelname: "); 
-string artikelname = Console.ReadLine(); 
-
-//Eingabe. Benutzer gibt Einzelpreis an.
-Console.WriteLine("Einzelpreis: ");
-string einzelpreis = Console.ReadLine();
-
-//Verarbeitung. Programm waldet Variable 'string' in 'decimal' um.
-decimal einzelpreisdec = decimal.Parse(einzelpreis); 
-
-//Eingabe. Benutzer gibt Menge an.
-Console.WriteLine("Menge: "); 
-string menge = Console.ReadLine();
-
-//Verarbeitung. Programm waldet Variable 'string' in 'int' um.
-int mengeint = int.Parse(menge); 
-
-//Verarbeitung. Programm rechnet Gesamtpreis.
-decimal gesamtpreis = einzelpreisdec * mengeint; 
-
-//Ausgabe. Programm gibt Artikelname an. 
-Console.WriteLine("Artikelname: " + artikelname); 
-
-//Ausgabe. Programm gibt Einzelname an. 
-Console.WriteLine("Einzelpreis: " + einzelpreisdec + " CHF");
-
-//Ausgabe. Programm gibt Menge an. 
-Console.WriteLine("Menge: " + mengeint); 
-
-//Ausgabe. Programm gibt Gesamtpreis an. 
-Console.WriteLine("Gesamtpreis: " + gesamtpreis + " CHF"); 
-```
----
 
 ### Erwartung vor Ausführung
-
-| Testfall | Eingaben | Soll-Ergebnis (vorher) | Ist-Ergebnis (nachher) | Erfüllt? |
-|---|---|---|---|---|
-| 1 | Apfelsaft CHF 2.50; Menge 3 | Artikel: Apfelschorle <br> Einzelpreis: CHF 2.50 <br> Menge: 3 <br> Gesamtpreis: CHF 7.50 | Artikel: Apfelschorle <br> Einzelpreis: CHF 2.50 <br> Menge: 3 <br> Gesamtpreis: CHF 7.50 | ☐ Ja ☐ Nein |
-| 2 | Sandwich CHF 5.80; Menge 3| Artikel: Sandwich <br> Einzelpreis: CHF 5.80 <br> Menge: 2 <br> Gesamtpreis: CHF 11.60 | Artikel: Sandwich <br> Einzelpreis: CHF 5.80 <br> Menge: 2 <br> Gesamtpreis: CHF 11.60 | ☐ Ja ☐ Nein |
-
----
+[Programm Mensa](LS5/Erwartung vor Ausführung.md)
 
 
 ### Programm C#
