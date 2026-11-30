@@ -182,7 +182,7 @@ Eingabe – Verarbeitung – Ausgabe
 
 
 ### Erwartung vor Ausführung
-[Programm Mensa](LS5/Erwartung vor Ausführung.md)
+[Programm Mensa](LS5/Erwartung_vor_Ausführung.md)
 
 
 ### Programm C#
