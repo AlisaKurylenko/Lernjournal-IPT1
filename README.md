@@ -6,6 +6,8 @@
 
 ---
 
+### Wichtige Begriffe
+[Begriffe](LS1/Wichtige_Begriffe.md)
 
 ---
 
