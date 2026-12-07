@@ -1,6 +1,6 @@
 # Lernjournal-IPT1
 
-## Learnsession 1
+## Lernsession 1
 
 > Einstieg
 
@@ -96,7 +96,7 @@
 Arbeitsverzeichnis --add--> Staging --commit--> Repository --push--> GitHub
 ```
 
-## Learnsession 3
+## Lernsession 3
 
 > Markdown
 
@@ -121,7 +121,7 @@ Arbeitsverzeichnis --add--> Staging --commit--> Repository --push--> GitHub
 | `\|` | Mit dem macht man die Tabelle |
 
 ---
-## Learnsession 4
+## Lernsession 4
 
 > Vom Problem zur Lösung
 
@@ -152,7 +152,7 @@ Arbeitsverzeichnis --add--> Staging --commit--> Repository --push--> GitHub
 [Praxisfall_Mensa](LS4/LS4_Arbeitsblatt_Praxisfall_Mensa.pdf)
 
 ---
-## Learningsession 5
+## Lernsession 5
 
 > Algorithmus und EVA in C#
 
@@ -181,7 +181,7 @@ Eingabe – Verarbeitung – Ausgabe
 
 ---
 
-## Learningsession 6
+## Lernsession 6
 
 [PAP](LS6/PAP_Mensa_Programm.png)
 
@@ -191,7 +191,7 @@ Eingabe – Verarbeitung – Ausgabe
 
 ---
 
-## Learningsession 7
+## Lernsession 7
 
 > Schleifen
 
@@ -215,7 +215,7 @@ do while
 [Aufgaben](./LS7)
 
 
-## Learningsession 8
+## Lernsession 8
 
 > Schleifen
 
@@ -230,4 +230,16 @@ Heute habe ich Mensa Programm mit Schleifen verbessert.
 [Mensa Programm mit Schleifen](LS8/Mensa+Schleife.cs)
 
 [PAP](LS8/PAP_Mensa_Schleifen.drawio.png)
+
+
+## Lernsession 9
+
+> Schleifen fertigstellen und testen
+
+---
+`07.12.2026`
+Heute habe ich das Programm Mensa fertiggestellt, Schleifen verbessert (`do while`-Mengeneingabe und `for`-Etikettenausgabe) und das Programm getestet. 
+
+[Mensa Programm mit verbesserte Schleifen](LS9/LS9.cs)
+
 
