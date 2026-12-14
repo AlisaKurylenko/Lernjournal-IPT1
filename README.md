@@ -164,4 +164,8 @@ Heute habe ich das Programm Mensa fertiggestellt, Schleifen verbessert (`do whil
 
 [Mensa Programm mit verbesserte Schleifen](LS9/LS9.cs)
 
+---
 
+## Lernsession 10
+
+> 
