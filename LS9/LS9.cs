@@ -2,8 +2,8 @@ Console.WriteLine("Artikelname: ");
 string artikelname = Console.ReadLine(); 
 
 Console.WriteLine("Einzelpreis: ");
-string einzelpreis = Console.ReadLine();
-decimal einzelpreisdec = decimal.Parse(einzelpreis); 
+decimal einzelpreisdec = decimal.Parse(Console.ReadLine());
+
 if (einzelpreisdec <= 0)
 {
     do
@@ -13,17 +13,20 @@ if (einzelpreisdec <= 0)
     } while (einzelpreisdec <= 0);
 }
 
-Console.WriteLine("Menge: "); 
-string menge = Console.ReadLine();
-int mengeint = int.Parse(menge);
-if (mengeint <= 0)
+int mengeint;
+bool istZahl; 
+do
 {
-    do
+    Console.WriteLine("Menge: ");
+    istZahl = int.TryParse(Console.ReadLine(), out mengeint);
+
+    if (!istZahl || mengeint < 1)
+
     {
-       Console.WriteLine("Ungültige Menge. Wählen Sie bitte andere: "); 
-       mengeint = int.Parse(Console.ReadLine());
-    } while (mengeint <= 0);
-}
+        Console.WriteLine("Ungültige Menge. Bitte wählen Sie andere.");
+    } 
+}while (!istZahl || mengeint < 1);
+Console.WriteLine("Menge übernommen.");
 
 Console.WriteLine("----- Ihre Einkauf -----");
 Console.WriteLine("Artikelname: " + artikelname); 

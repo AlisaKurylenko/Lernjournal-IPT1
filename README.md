@@ -160,9 +160,32 @@ Heute habe ich Mensa Programm mit Schleifen verbessert.
 
 ---
 `07.12.2026`
-Heute habe ich das Programm Mensa fertiggestellt, Schleifen verbessert (`do while`-Mengeneingabe und `for`-Etikettenausgabe) und das Programm getestet. 
+Heute habe ich das Programm Mensa fertiggestellt, Schleifen verbessert (`do while`-Mengeneingabe und `for`-Etikettenausgabe) und das Programm getestet. Ich habe heute auch neuer Art der Überprufung der Angaben kennengelernt (`TryParse...., out ...`).
 
 [Mensa Programm mit verbesserte Schleifen](LS9/LS9.cs)
+
+[PAP](LS9/PAP_LS9.drawio.png)
+
+### Wichtige Ergänzung
+Überprüfung der Menge Angabe:
+
+```
+int mengeint;
+bool istZahl; 
+do
+{
+    Console.WriteLine("Menge: ");
+    istZahl = int.TryParse(Console.ReadLine(), out mengeint); 
+
+    if (!istZahl || mengeint < 1)
+
+    {
+        Console.WriteLine("Ungültige Menge. Bitte wählen Sie andere.");
+    } 
+}while (!istZahl || mengeint < 1);
+Console.WriteLine("Menge übernommen.");
+
+```
 
 ---
 
